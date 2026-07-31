@@ -2,6 +2,7 @@ import React, { createContext, useContext, useState } from 'react'
 
 interface DriverInfo {
   id: string
+  _id?: string
   name: string
   email: string
   phone: string
